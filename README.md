@@ -1,8 +1,9 @@
 # ISM2411 Capstone Project: Accounts Payable Analysis
 Video Presentation: https://youtu.be/uKD-D4im-zc
+
 Name: Danniela Santillan
 
-USF Email: [dannielas@usf.edu](url)
+USF Email: dannielas@usf.edu
 
 Instructor: Markum Reed
 
